@@ -41,9 +41,9 @@
   ],
   "downloads": {
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/band11-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/band11-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -52,9 +52,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/band11-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/band11-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -63,9 +63,9 @@
       ]
     },
     "xmb9": {
-      "version": "1.1.0",
-      "file_name": "downloads/band9std-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/band9std-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -74,9 +74,9 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/band10pro-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/band10pro-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -85,9 +85,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/band10-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/band10-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -96,9 +96,9 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/band10-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/band10-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -107,9 +107,9 @@
       ]
     },
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/watch6-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/watch6-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -118,9 +118,9 @@
       ]
     },
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/band9pro-星夜工具-UI8R10-内存与打开响应优化.bin",
-      "versionCode": 65792,
+      "version": "1.1.1",
+      "file_name": "downloads/band9pro-星夜工具-UI8R10R2.bin",
+      "versionCode": 65793,
       "updatelogs": [
         {
           "version": "1.1.0",
@@ -130,6 +130,10 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.1.1",
+      "strategy": "prompt"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
