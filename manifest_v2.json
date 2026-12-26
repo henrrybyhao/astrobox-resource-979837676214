@@ -41,10 +41,14 @@
   ],
   "downloads": {
     "xmb11": {
-      "version": "1.1.1",
-      "file_name": "downloads/band11-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/band11-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。\n3. 修复快应用列表首次加载失败后，隐藏或恢复显示可能报错的问题。再次点击「打开」时会重试。"
+        },
         {
           "version": "1.1.1",
           "content": "本机型功能不变。已在本地复测普通快应用和隐藏快应用的启动流程。"
@@ -56,10 +60,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.1",
-      "file_name": "downloads/band11-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/band11-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。\n3. 修复快应用列表首次加载失败后，隐藏或恢复显示可能报错的问题。再次点击「打开」时会重试。"
+        },
         {
           "version": "1.1.1",
           "content": "本机型功能不变。已在本地复测普通快应用和隐藏快应用的启动流程。"
@@ -71,10 +79,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.1.1",
-      "file_name": "downloads/band9std-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/band9std-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。\n3. 修复快应用列表首次加载失败后，隐藏或恢复显示可能报错的问题。再次点击「打开」时会重试。\n4. 改善对旧版隐藏清单和特殊空白字符的兼容性，减少「隐藏清单未核实」误报。清单损坏或无法读取时仍会提示并保留原文件。"
+        },
         {
           "version": "1.1.1",
           "content": "修复打开普通或隐藏快应用时，可能提示“启动或回读异常”且应用无法启动的问题。"
@@ -86,10 +98,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.1.1",
-      "file_name": "downloads/band10pro-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/band10pro-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。"
+        },
         {
           "version": "1.1.1",
           "content": "1. 修复打开普通或隐藏快应用时可能提示“启动或回读异常”的问题。\n2. 修复首次加载失败后，切换快应用隐藏状态可能报错的问题。"
@@ -101,10 +117,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.1.1",
-      "file_name": "downloads/band10-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/band10-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。\n3. 修复快应用列表首次加载失败后，隐藏或恢复显示可能报错的问题。再次点击「打开」时会重试。"
+        },
         {
           "version": "1.1.1",
           "content": "修复打开普通或隐藏快应用时，可能提示“启动或回读异常”且应用无法启动的问题。"
@@ -116,10 +136,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.1",
-      "file_name": "downloads/band10-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/band10-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。\n3. 修复快应用列表首次加载失败后，隐藏或恢复显示可能报错的问题。再次点击「打开」时会重试。"
+        },
         {
           "version": "1.1.1",
           "content": "修复打开普通或隐藏快应用时，可能提示“启动或回读异常”且应用无法启动的问题。"
@@ -131,10 +155,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.1.1",
-      "file_name": "downloads/watch6-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/watch6-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。\n3. 修复快应用清单写入中断后，必须先进入存储页面才能重新隐藏或恢复显示的问题。现在可直接在应用列表重试。"
+        },
         {
           "version": "1.1.1",
           "content": "本机型功能不变。已在本地复测普通快应用和隐藏快应用的启动流程。"
@@ -146,10 +174,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.1.1",
-      "file_name": "downloads/band9pro-星夜工具-UI8R10R2.bin",
-      "versionCode": 65793,
+      "version": "1.1.2",
+      "file_name": "downloads/band9pro-星夜工具-UI8R12.bin",
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "1. 表盘新增数字秒，秒数缩小显示，时分位置保持固定。息屏或离开表盘时暂停刷新，返回后自动校时。\n2. 统一使用「清理存储」的名称，清理范围不变。\n3. 修复快应用列表首次加载失败后，隐藏或恢复显示可能报错的问题。再次点击「打开」时会重试。"
+        },
         {
           "version": "1.1.1",
           "content": "修复打开普通或隐藏快应用时，可能提示“启动或回读异常”且应用无法启动的问题。"
@@ -162,10 +194,6 @@
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "1.1.1",
-      "strategy": "prompt"
-    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
